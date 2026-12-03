@@ -47,3 +47,14 @@ MIT
 <p align="center">
   <sub>⚡ Built as part of a portfolio of real-world projects across Full-Stack, AI/Data, Mobile, and Systems</sub>
 </p>
+
+## 🚀 How to Run
+
+### Start the Application
+npm start  # runs Expo React Native app (requires expo CLI)
+
+### Seed/Initialize Data
+npx expo start  # starts the development server
+
+### Run Tests
+npm test  # runs unit tests
